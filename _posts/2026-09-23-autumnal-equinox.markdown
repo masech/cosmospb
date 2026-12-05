@@ -4,9 +4,7 @@ title:  "Осень начинается"
 author: Пётр Милорадович
 ---
 
-<a href="https://commons.wikimedia.org/wiki/File:Солнцестояние_и_Равноденствие.jpg">
-  <img src="/assets/images/equinox-and-solstice-2.png" style="max-height: 500px; max-width: 700px;">
-</a>
+<img src="/assets/images/equinox-and-solstice-2.png" style="max-height: 500px; max-width: 700px;">
 <p style="color: gray; font-size: 12px;">Схема перемещения Солнца по небесной сфере</p>
 
 <br>
